@@ -1,0 +1,15 @@
+# compiled output and dependencies
+/dist
+/build
+node_modules # Loại bỏ dấu / để loại trừ tất cả node_modules trong dự án
+
+# sensitive environment files
+/Server/.env
+/Client/.env
+.env
+*.env.* # Loại trừ .env.local, .env.development, v.v.
+
+# misc
+# Thêm file log, cache, v.v. thường gặp
+*.log
+.DS_Store
